@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/28/">
+    <Project Path="TheStrongestBeam/TheStrongestBeam.csproj" Id="47734986-3e00-4904-ad0c-5c210f58e38c" />
+  </Folder>
+  <Folder Name="/37/">
+    <Project Path="HorsesInConflict/HorsesInConflict.csproj" Id="b8543c72-f187-4e78-9fa9-2cef3e1bcc8d" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="ConsoleExtension/Shared.csproj" />
+  </Folder>
+</Solution>
