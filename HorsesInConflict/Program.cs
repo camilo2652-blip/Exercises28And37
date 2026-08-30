@@ -1,9 +1,13 @@
 ﻿using Shared;
 
-var ubicaciones = ConsoleExtension.GetString(
-    "Ingrese ubicación de los caballos: ")!;
+var answer = string.Empty;
+var options = new List<string> { "s", "n" };
 
-var caballos = ubicaciones.Split(',');
+do
+{
+
+    var ubicaciones = ConsoleExtension.GetString("Ingrese ubicación de los caballos: ")!;
+    var caballos = ubicaciones.Split(',');
 
 foreach (var caballo in caballos)
 {
@@ -49,3 +53,15 @@ foreach (var caballo in caballos)
 
     Console.WriteLine();
 }
+    do
+    {
+        answer = ConsoleExtension.GetValidOptions(
+            "Deseas continuar [S]i, [N]o?.......: ",
+            options);
+
+    } while (!options.Any(x =>
+        x.Equals(answer, StringComparison.CurrentCultureIgnoreCase)));
+
+} while (answer!.Equals("s", StringComparison.CurrentCultureIgnoreCase));
+
+Console.WriteLine("Game over");
